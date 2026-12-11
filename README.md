@@ -10,9 +10,10 @@ Data Analyst passionate about SQL, Python, BigQuery and Power BI.
 - HTML & CSS
 
 ## Featured Projects
-- 📊 E-commerce Sales Analysis
+- 📊 E-commerce Sales Analysis (Power Bi)
 - ⚽ Serie A Prediction
-- 🌐 HTML Portfolio
+- 🌐 Widgetshop(Sql , Data Studio)
+-    FitBit Data Analysis
 
 ## Currently Learning
 - Machine Learning
